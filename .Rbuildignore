@@ -1,0 +1,10 @@
+^data-raw$
+^python$
+^docs$
+^.*\.Rproj$
+^\.Rproj\.user$
+^\.git$
+^\.github$
+^\.gitignore$
+^run-next\.sh$
+^LICENSE\.md$

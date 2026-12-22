@@ -1,0 +1,13 @@
+.Rproj.user
+.Rhistory
+.RData
+.DS_Store
+*.Rcheck/
+*.tar.gz
+run-next.sh
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+.pytest_cache/

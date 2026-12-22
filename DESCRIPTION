@@ -1,0 +1,29 @@
+Package: usbabynames
+Title: US Baby Names 1880-2025
+Version: 0.1.0
+Authors@R: c(
+    person("Chester", "Ismay", email = "chester.ismay@gmail.com",
+           role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0003-2820-2547")),
+    person("Hadley", "Wickham", role = "aut",
+           comment = "Author of the original babynames package"),
+    person("RStudio", role = "cph",
+           comment = "Copyright holder of the original babynames package"))
+Description: US baby names provided by the Social Security Administration
+    (SSA), for births from 1880 to 2025. Contains all names used for at least
+    5 children of either sex, with applicant totals, cohort life tables, and
+    live births. An updated version of the 'babynames' package, whose data
+    end in 2017, with the same dataset and column names.
+License: CC0
+Depends:
+    R (>= 4.1.0)
+Imports:
+    tibble
+Suggests:
+    testthat (>= 3.0.0)
+Encoding: UTF-8
+Language: en-US
+LazyData: true
+LazyDataCompression: xz
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.0.0
