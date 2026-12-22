@@ -19,5 +19,7 @@ SSA releases a new year each May.
 4. Run `Rscript data-raw/build.R` and `python python/build_data.py`.
 5. Change the years and expected values in both test files, `DESCRIPTION`,
    `R/data.R`, and the README files. Then run `Rscript -e 'devtools::document()'`.
-6. Run `Rscript -e 'devtools::check()'`, `pytest python`, and
+6. Install the package, run `Rscript data-raw/readme-plot.R`, and correct the
+   plot title and the alt text in `README.md` if the numbers changed.
+7. Run `Rscript -e 'devtools::check()'`, `pytest python`, and
    `data-raw/reconcile.sh`.

@@ -24,6 +24,10 @@ library(usbabynames)
 subset(babynames, name == "Chester" & year >= 2020)
 ```
 
+![Two line charts of boys named Chester by birth year, 1880 to 2025. The count peaks at 3,698 in 1920 and is 107 in 2025. The share peaks at 352 per 100,000 boys in 1918 and is 6 in 2025.](man/figures/README-chester.png)
+
+The script for this plot is [data-raw/readme-plot.R](data-raw/readme-plot.R).
+
 If the original babynames package is attached too, the one attached last wins.
 Write `usbabynames::babynames` to be certain.
 
