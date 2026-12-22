@@ -18,9 +18,21 @@ SSA releases a new year each May.
 3. Change the file names and `last_year` in `build.R` and `python/build_data.py`.
 4. Run `Rscript data-raw/build.R` and `python python/build_data.py`.
 5. Change the years and expected values in both test files, `DESCRIPTION`,
-   `R/data.R`, and the README files. Then run `Rscript -e 'devtools::document()'`.
-6. Install both packages, run `Rscript data-raw/readme-plot.R` and
-   `python python/readme_plots.py`, and correct the plot titles and the alt text
-   in `README.md` if the numbers changed.
+   `R/data.R`, `README.qmd`, and `python/README.md`. Then run `Rscript -e 'devtools::document()'`.
+6. Install both packages, then build `README.md` and its plots (see below).
+   Correct the plot titles and alt text in `README.qmd` if the numbers changed.
 7. Run `Rscript -e 'devtools::check()'`, `pytest python`, and
    `data-raw/reconcile.sh`.
+
+## Build README.md
+
+`README.md` is made from `README.qmd`, which runs the R and Python examples and
+draws the plots. Never edit `README.md` directly. This needs Quarto, Chrome (for
+the plotly image), and the R packages knitr, rmarkdown, reticulate, and ggplot2.
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -e ./python
+.venv/bin/pip install --group python/pyproject.toml:plots
+RETICULATE_PYTHON="$PWD/.venv/bin/python" quarto render README.qmd
+```

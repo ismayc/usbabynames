@@ -8,3 +8,9 @@
 ^\.gitignore$
 ^run-next\.sh$
 ^LICENSE\.md$
+^README\.qmd$
+^README_files$
+^README\.html$
+^\.venv$
+^chester-plotly\.html$
+^\.quarto$
