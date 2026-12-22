@@ -33,11 +33,11 @@ R and Python. It is an updated version of Hadley Wickham's
 
 ## R
 
-Install from the package folder:
+Install from GitHub:
 
 ```r
 install.packages("remotes")
-remotes::install_local(".")
+remotes::install_github("ismayc/usbabynames")
 ```
 
 Children named Chester since 2020 (a name with fewer than 5 uses for a sex
@@ -96,10 +96,10 @@ ggsave("man/figures/README-chester.png", p, width = 8, height = 6.5,
 
 ## Python
 
-Install from the repository folder:
+Install from GitHub:
 
 ```bash
-pip install ./python
+pip install "git+https://github.com/ismayc/usbabynames#subdirectory=python"
 ```
 
 Each table is a [polars](https://pola.rs) DataFrame, read on first use.
@@ -112,8 +112,8 @@ babynames.filter(pl.col("name") == "Chester", pl.col("year") >= 2020)
 ```
 
 The two plots below use every year from 1880 to 2025, for boys. They need a few
-more packages: `pip install --group python/pyproject.toml:plots`. Both start from
-these tables:
+more packages: `pip install plotnine plotly kaleido pandas pyarrow`. Both start
+from these tables:
 
 ```{python}
 panels = ["Boys named Chester", "Per 100,000 boys with a Social Security record"]

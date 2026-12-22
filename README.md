@@ -18,11 +18,11 @@ a new `library()` line.
 
 ## R
 
-Install from the package folder:
+Install from GitHub:
 
 ``` r
 install.packages("remotes")
-remotes::install_local(".")
+remotes::install_github("ismayc/usbabynames")
 ```
 
 Children named Chester since 2020 (a name with fewer than 5 uses for a
@@ -94,10 +94,10 @@ The share peaks at 352 per 100,000 boys in 1918 and is 6 in
 
 ## Python
 
-Install from the repository folder:
+Install from GitHub:
 
 ``` bash
-pip install ./python
+pip install "git+https://github.com/ismayc/usbabynames#subdirectory=python"
 ```
 
 Each table is a [polars](https://pola.rs) DataFrame, read on first use.
@@ -125,8 +125,8 @@ babynames.filter(pl.col("name") == "Chester", pl.col("year") >= 2020)
 
 The two plots below use every year from 1880 to 2025, for boys. They
 need a few more packages:
-`pip install --group python/pyproject.toml:plots`. Both start from these
-tables:
+`pip install plotnine plotly kaleido pandas pyarrow`. Both start from
+these tables:
 
 ``` python
 panels = ["Boys named Chester", "Per 100,000 boys with a Social Security record"]
