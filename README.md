@@ -46,6 +46,22 @@ babynames.filter(pl.col("name") == "Chester", pl.col("year") >= 2020)
 
 Each table is a [polars](https://pola.rs) DataFrame, read on first use.
 
+The same plot with [plotnine](https://plotnine.org):
+
+![Drawn with plotnine. Two line charts of boys named Chester by birth year, 1880 to 2025, with the same values as the R plot above.](python/figures/chester-plotnine.png)
+
+And with [plotly](https://plotly.com/python/), as a still image here:
+
+![Drawn with plotly. Two line charts of boys named Chester by birth year, 1880 to 2025, with the same values as the R plot above.](python/figures/chester-plotly.png)
+
+The script for both is [python/readme_plots.py](python/readme_plots.py). Give it a
+folder to get the interactive plotly page too:
+
+```bash
+pip install --group python/pyproject.toml:plots
+python python/readme_plots.py .
+```
+
 ## Differences from babynames 1.0.1
 
 * SSA revises earlier years in each release. For 1880 to 2017, 116,866 of the

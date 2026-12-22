@@ -14,3 +14,5 @@ dependencies = ["polars>=1.21"]
 
 [dependency-groups]
 dev = ["pytest"]
+# for readme_plots.py; plotnine reads polars tables through pandas and pyarrow
+plots = ["kaleido>=1", "pandas", "plotly>=6", "plotnine>=0.14", "pyarrow"]

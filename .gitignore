@@ -5,6 +5,7 @@
 *.Rcheck/
 *.tar.gz
 run-next.sh
+chester-plotly.html
 .venv/
 __pycache__/
 *.egg-info/
