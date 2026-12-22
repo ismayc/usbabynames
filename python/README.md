@@ -1,12 +1,13 @@
 # usbabynames
 
-US baby names from the Social Security Administration, 1880 to 2025, as pandas
+US baby names from the Social Security Administration, 1880 to 2025, as polars
 DataFrames. The tables match those in the R package of the same name.
 
 ```python
+import polars as pl
 from usbabynames import babynames, applicants, lifetables, births
 
-babynames.query("name == 'Chester' and year >= 2020")
+babynames.filter(pl.col("name") == "Chester", pl.col("year") >= 2020)
 ```
 
 `babynames` has one row for each year, sex, and name with at least 5 uses, with

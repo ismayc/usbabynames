@@ -38,12 +38,13 @@ pip install ./python
 ```
 
 ```python
+import polars as pl
 from usbabynames import babynames
 
-babynames.query("name == 'Chester' and year >= 2020")
+babynames.filter(pl.col("name") == "Chester", pl.col("year") >= 2020)
 ```
 
-Each table is a pandas DataFrame, read on first use.
+Each table is a [polars](https://pola.rs) DataFrame, read on first use.
 
 ## Differences from babynames 1.0.1
 
